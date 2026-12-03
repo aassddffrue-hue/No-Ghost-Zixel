@@ -1,0 +1,10 @@
+name: NoGhostZixel
+version: 1.0
+main: com.kovak.zixel.ZixelCombat
+api-version: '1.21'
+description: Zixel QuickBox Combat System - Hit Registration and Combo.
+author: Kovak
+commands:
+  combat:
+    description: Reload config or check status.
+    permission: zixel.admin
