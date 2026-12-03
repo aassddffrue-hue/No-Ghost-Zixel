@@ -1,0 +1,30 @@
+# NoGhost - Zixel QuickBox Combat Config
+
+settings:
+  # المسافة القصوى للضربة (بلوك)
+  max-hit-distance: 4.5
+  # مسح وقت المناعة (Invincibility Frames) لضمان تسجيل الضربة المتتالية
+  force-hit-registration: true
+  # تجاهل اتجاه النظر (يفيد للاعبين اللي يتحركون بسرعة على الجوال)
+  ignore-line-of-sight: false
+
+combo:
+  enabled: true
+  # الوقت المطلوب لإعادة تصفير الكومبو (بالملي ثانية) - 3000 يعني 3 ثواني
+  reset-time-ms: 3000
+  # إظهار عداد الكومبو على الشاشة (Action Bar)
+  show-action-bar: true
+
+knockback:
+  # تفعيل تخصيص قوة الدفع
+  custom-knockback: false
+  # مضاعف الدفع الأفقي (1.0 = افتراضي)
+  horizontal-multiplier: 1.0
+  # مضاعف الدفع العمودي (1.0 = افتراضي)
+  vertical-multiplier: 1.0
+
+air-hits:
+  # تفعيل تسجيل الضربات في الهواء
+  enabled: true
+  # مسح وقت المناعة إذا كان اللاعب في الهواء
+  force-air-registration: true
